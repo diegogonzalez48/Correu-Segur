@@ -1,0 +1,10 @@
+# Zona heretada de la botiga. Està MAL FETA a propòsit: no la copiïs.
+botiga.example TXT v=spf1 mx include:_spf.butlletins.example ~all
+botiga.example TXT v=spf1 ip4:192.0.2.0/24 +all
+botiga.example MX 10 mail.botiga.example
+mail.botiga.example A 192.0.2.25
+_spf.butlletins.example TXT v=spf1 ip4:198.51.100.0/24 -all
+2019._domainkey.botiga.example TXT v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC17UBIgAfg/xTz0mwdOL8POBVkUwqfxMDBN8DhgDzfOWDj4MXZbBLtUzJjzb5Jjml5MGsYNro3A0WNRQcQPUm7Dryb+ZBuNvbX1Ugqk7MHp2MLayXPXkmoPeucTAygRvhdSjaHtjBh7gU4sX2ugUtTOJJEUJm8kBVvTn9SjIXwCQIDAQAB
+nou._domainkey.botiga.example TXT v=DKIM1; k=rsa; t=y; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvc0Mwj6Vmg1mSITk6JIwqsOFUMlrUh6FBe0TBfHKbFgDUGfwSdh4zWCQ6nYqVXJhmmTH/a81rtcVt7TiQbA9bV/W4DLnppFZqTzfpNDseoBt8yMPT7slBfQHOoZcVE+w8QtYEVSvuln4kWKS9Sistwc4tCebMV2mY9D9IpVAA2eO9uApOXWfGxeqUm7hZe26T1EoKpCEfh7G+TK968megwuJI5vAw1lzViAt3f8NtP1urB8my75kI6tXG2Q+OBUaK8oG7WHgUGE/yNjwfISzequsHVhq+OOVPmwPmqfIHETwE2h52qqoMfU9ZFpP7ac2DmgkedsE81QZ03zzqclMswIDAQAB
+_dmarc.botiga.example TXT v=DMARC1; p=none; pct=50; rua=mailto:informes@analitza.example
+

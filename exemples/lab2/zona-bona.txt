@@ -1,0 +1,10 @@
+# Una manera de deixar-la bé. Les claus DKIM són d'exemple: el selector s2027 s'ha de fer nou.
+botiga.example TXT v=spf1 mx ip4:192.0.2.0/24 include:_spf.butlletins.example -all
+botiga.example MX 10 mail.botiga.example
+mail.botiga.example A 192.0.2.25
+_spf.butlletins.example TXT v=spf1 ip4:198.51.100.0/24 -all
+2019._domainkey.botiga.example TXT v=DKIM1; p=
+_dmarc.botiga.example TXT v=DMARC1; p=reject; np=reject; rua=mailto:informes@analitza.example
+botiga.example._report._dmarc.analitza.example TXT v=DMARC1
+_mta-sts.botiga.example TXT v=STSv1; id=20270201
+_smtp._tls.botiga.example TXT v=TLSRPTv1; rua=mailto:tls@botiga.example

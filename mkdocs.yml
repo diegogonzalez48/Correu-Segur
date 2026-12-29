@@ -1,0 +1,80 @@
+site_name: Correu segur
+site_description: "Qui ha enviat aquest missatge? SPF, DKIM i DMARC (RFC 9989), xifratge entre servidors, phishing i frau del fals directiu"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Correu-Segur/
+repo_url: https://github.com/diegogonzalez48/Correu-Segur
+repo_name: Correu-Segur
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - "Inici": index.md
+  - "1 · Entendre-ho":
+      - "L0 · Com viatja un correu": l0-viatge.md
+      - "L1 · SPF: qui pot enviar": l1-spf.md
+      - "L2 · DKIM: signar": l2-dkim.md
+      - "L3 · DMARC: lligar-ho": l3-dmarc.md
+  - "2 · Protegir-ho":
+      - "L4 · Xifrar pel camí": l4-xifrar.md
+      - "L5 · De p=none a p=reject": l5-desplegar.md
+  - "3 · Les persones":
+      - "L6 · Phishing, avui": l6-phishing.md
+      - "L7 · El fals directiu": l7-frau.md
+  - "4 · Laboratoris":
+      - "Lab 1 · Vuit missatges": labs/lab1.md
+      - "Lab 2 · La zona heretada": labs/lab2.md
+      - "Lab 3 · Triatge": labs/lab3.md
+  - "Annexos":
+      - "A · Full de referència": annexos/xuleta.md
+      - "B · Ús als mòduls": annexos/moduls.md
+  - "Bibliografia oficial": bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
