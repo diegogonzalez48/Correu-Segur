@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Un correu té dos remitents</title>
+<desc id="d">El sobre porta MAIL FROM i el fan servir els servidors. El paper de dins porta From i és el que veu la persona. SPF comprova el del sobre. Només DMARC exigeix que coincideixin.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="428" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Un correu té dos remitents</text>
+<rect x="28" y="72" width="400" height="232" rx="10" fill="#fdeedd" stroke="#a34700" stroke-width="2"/>
+<path d="M28 82L228 170L428 82" fill="none" stroke="#a34700" stroke-width="2"/>
+<text x="44" y="290" font-size="16" fill="#a34700" text-anchor="start" font-weight="700">El sobre</text>
+<rect x="92" y="142" width="272" height="122" rx="6" fill="#ffffff" stroke="#0b57a4" stroke-width="2"/>
+<text x="108" y="166" font-size="15" fill="#0b57a4" text-anchor="start" font-weight="700">El paper</text>
+<text x="108" y="192" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">From: Empresa</text>
+<text x="108" y="211" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">&lt;noticies@empresa.lab&gt;</text>
+<text x="108" y="240" font-size="13" fill="#17313a" text-anchor="start" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">Subject: Butlletí de febrer</text>
+<rect x="452" y="74" width="320" height="68" rx="8" fill="#fdeedd" stroke="#a34700" stroke-width="1.7"/>
+<text x="464" y="97" font-size="12.5" fill="#a34700" text-anchor="start" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">MAIL FROM: rebot@butlletins.example</text>
+<text x="464" y="116" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">el fan servir els servidors, per tornar errors</text>
+<text x="464" y="134" font-size="13" fill="#a34700" text-anchor="start" font-weight="700">SPF el comprova</text>
+<rect x="452" y="152" width="320" height="68" rx="8" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.7"/>
+<text x="464" y="175" font-size="12.5" fill="#0b57a4" text-anchor="start" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">From: noticies@empresa.lab</text>
+<text x="464" y="194" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">és l&#x27;únic que veu la persona</text>
+<text x="464" y="212" font-size="13" fill="#0b57a4" text-anchor="start" font-weight="700">ningú el comprova, si no hi ha DMARC</text>
+<rect x="452" y="236" width="320" height="68" rx="8" fill="#e0f2f0" stroke="#00695c" stroke-width="1.7"/>
+<text x="464" y="260" font-size="16" fill="#00695c" text-anchor="start" font-weight="700">DMARC</text>
+<text x="464" y="284" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">exigeix que el domini sigui el mateix</text>
+<rect x="28" y="320" width="744" height="84" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="344" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Que siguin diferents és normal: butlletins, llistes, programes de facturació.</text>
+<text x="44" y="366" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Les capçaleres es llegeixen de baix a dalt: cada servidor hi posa el seu «Received» a sobre.</text>
+<text x="44" y="388" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Només et pots refiar del que ha escrit el teu servidor: la resta la pot haver inventat qui escriu.</text>
+</svg>

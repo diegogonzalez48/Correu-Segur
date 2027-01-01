@@ -5,6 +5,8 @@
 
 ## Els dos remitents
 
+[![El sobre el miren els servidors i el paper el veu la persona](assets/images/sobre-i-paper.svg){ width="800" loading=lazy }](assets/images/sobre-i-paper.svg)
+
 | | Sobre | Paper |
 | --- | --- | --- |
 | Nom tècnic | `MAIL FROM`, *Return-Path* | Capçalera `From:` |

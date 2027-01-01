@@ -3,6 +3,8 @@
 !!! abstract "En 1 minut"
     DMARC fa la pregunta que faltava: el domini que **veu la persona** coincideix amb el que ha passat SPF o DKIM? I diu què fer si no.
 
+[![SPF mira d'on ve, DKIM si està sencer i DMARC si coincideix amb el remitent que es veu](assets/images/spf-dkim-dmarc.svg){ width="800" loading=lazy }](assets/images/spf-dkim-dmarc.svg)
+
 ## L'alineació
 
 ```text
